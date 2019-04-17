@@ -1,4 +1,6 @@
-Below are descriptions of all column added by DART-ID onto your input data
+Below are descriptions of all column added by DART-ID onto your input data.
+
+Note, if you are providing peptide-level data (e.g., MaxQuant's ```evidence.txt``` instead of ```msms.txt```), then all values are for the best PSM and not all PSMs. 
 
 ## Confidence Update
 
