@@ -42,7 +42,7 @@ make /path/to/DART-ID/dart_id/models/fit_RT3e
 Now run our compiled model:
 
 ```bash
-./fit_RT3e optimize iters=20000 save_iterations=1 init='/path/to/stan_init_list.json' data file='/path/to/stan_input.json' output file='output.csv' diagnostic_file='diagnostic.txt'
+./fit_RT3e optimize iter=20000 save_iterations=1 init='/path/to/stan_init_list.json' data file='/path/to/stan_input.json' output file='output.csv' diagnostic_file='diagnostic.txt'
 ```
 In ```output.csv``` each line of the file corresponds to an iteration, and the columns are the number of parameters. For large alignments this file can be several gigabytes big so we don't recommend trying to open those in R or Excel. Instead extract parameters from each iteration by using the ```tail``` or ```sed``` commands:
 
